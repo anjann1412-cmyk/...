@@ -1,3 +1,8 @@
+import heroAgencyImg from '../assets/images/hero_ecommerce_agency_1796389459046.jpg';
+import avatarRajeshwariImg from '../assets/images/seller_avatar_rajeshwari_1796389458968.jpg';
+import avatarHarpreetImg from '../assets/images/seller_avatar_harpreet_1796389460348.jpg';
+import avatarSiddharthImg from '../assets/images/seller_avatar_siddharth_1796389463251.jpg';
+
 export const CONTACT_INFO = {
   brandName: 'Bansal E-Commerce',
   tagline: 'Grow Your Business With Strategy',
@@ -321,7 +326,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     outcome: '8 to 46 daily orders in 4 months',
     quote:
       'Before Bansal E-Commerce, our stainless cookware listings sat on page four with barely 8 orders a day. Within four months of rewriting our SEO titles and fixing our pricing tiers, we now average 46 daily orders at a healthier net margin.',
-    avatar: '/src/assets/images/seller_avatar_rajeshwari_1796389458968.jpg',
+    avatar: avatarRajeshwariImg,
     initials: 'RV',
   },
   {
@@ -334,7 +339,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     outcome: '₹3.2L to ₹14.5L monthly sales',
     quote:
       'Returns and suppressed listings were quietly draining our profits every quarter. Their account manager cleaned up our size charts, fixed 60+ catalog errors in two weeks, and scaled our monthly revenue from ₹3.2L to ₹14.5L.',
-    avatar: '/src/assets/images/seller_avatar_harpreet_1796389460348.jpg',
+    avatar: avatarHarpreetImg,
     initials: 'HG',
   },
   {
@@ -347,7 +352,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     outcome: '34% lower ad spend, 3X organic orders',
     quote:
       'We used to burn money on sponsored ads because our organic rank never held. Bansal rebuilt our keyword architecture and Buy Box pricing model—our ad spend dropped by 34% while organic daily orders tripled.',
-    avatar: '/src/assets/images/seller_avatar_siddharth_1796389463251.jpg',
+    avatar: avatarSiddharthImg,
     initials: 'SK',
   },
 ];
@@ -398,5 +403,4 @@ export const MARKETPLACE_OPTIONS = [
   'Multiple Marketplaces',
 ] as const;
 
-export const HERO_IMAGE_PATH =
-  '/src/assets/images/hero_ecommerce_agency_1796389459046.jpg';
+export const HERO_IMAGE_PATH = heroAgencyImg;
